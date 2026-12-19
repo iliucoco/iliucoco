@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  猫已经睡了. 如果你的 Mac 还不肯睡, 我写的 <a href="https://github.com/iliucoco/WakeBar">WakeBar</a> 或许可以帮你找出原因.
+  猫已经睡了. 如果你的 Mac 还不肯睡, <a href="https://github.com/iliucoco/WakeBar">WakeBar</a> 或许可以帮你找出原因.
 </p>
 
 <p align="center">
